@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "naturaldisasters",
+  "version": "${version}",
+  "name": "Natural Disasters Mod",
+  "description": "Tornados, tsunamis, terremotos y más desastres naturales.",
+  "authors": ["Tú"],
+  "license": "MIT",
+  "icon": "assets/naturaldisasters/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.naturaldisasters.NaturalDisasters"],
+    "client": ["com.naturaldisasters.client.NaturalDisastersClient"]
+  },
+  "mixins": [{ "config": "naturaldisasters.mixins.json", "environment": "client" }],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
